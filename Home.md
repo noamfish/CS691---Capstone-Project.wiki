@@ -8,3 +8,5 @@ Team Members:
 * Ileana Kennedy
 * Griffin King
 * Mohan Nawani
+![60f04e79-0c0f-4820-aa1f-df003e4eaf17](https://user-images.githubusercontent.com/60551996/159965650-4157600e-8e11-4228-8dbe-adf714515803.jpg)
+
