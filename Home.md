@@ -11,9 +11,11 @@ Team Members:
 
 
 Deliverable #1:
+
 [Train and Gain Fighting Game.pptx.pdf](https://github.com/noamfish/CS691---Capstone-Project/files/8137728/Train.and.Gain.Fighting.Game.pptx.pdf)
 
 [Deliverable #1 Project Video](https://drive.google.com/file/d/1Y5SkhtRx8kk1wAFCnHMjYaht3LMAcikb/view?usp=sharing)
 
 Deliverable #2:
+
 [Deliverable #2 Video](https://drive.google.com/file/d/1EFSrbUokk2NZkIVN0_wejxFpAiL4UK1g/view?usp=sharing )
