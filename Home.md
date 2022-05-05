@@ -29,3 +29,6 @@ Deliverable #3:
 Deliverable #4:
 
 [MVP Demonstration](https://drive.google.com/file/d/169COPZFrSehpcYzxzcyfvcIQ_HyJrLIF/view?usp=sharing)
+
+[Deliverable # 4 Presentation Slides](https://github.com/noamfish/CS691---Capstone-Project/files/8636313/Final.Presentation.pptx)
+
