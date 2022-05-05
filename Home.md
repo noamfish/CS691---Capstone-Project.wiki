@@ -18,4 +18,6 @@ Deliverable #1:
 
 Deliverable #2:
 
+[Deliverable 2.pptx](https://github.com/noamfish/CS691---Capstone-Project/files/8346029/Deliverable.2.pptx)
+
 [Deliverable #2 Video](https://drive.google.com/file/d/1EFSrbUokk2NZkIVN0_wejxFpAiL4UK1g/view?usp=sharing )
