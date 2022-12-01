@@ -18,7 +18,6 @@ Team Members:
 
 <img src="https://user-images.githubusercontent.com/60551996/166976145-1c5fa672-b8c8-408d-bf65-909e341e7880.jpg" alt="" title="" width="450" height="600" />
 
-![mohan](https://user-images.githubusercontent.com/60551996/166976145-1c5fa672-b8c8-408d-bf65-909e341e7880.jpg)
 
 Deliverable #1:
 
