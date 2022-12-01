@@ -74,3 +74,9 @@ Deliverable #6:
 [Deliverable # 6 Presentation Slides](https://github.com/noamfish/CS691---Capstone-Project/files/9933170/Deliverable.6.pdf)
 
 [Deliverable # 6 Video](https://drive.google.com/file/d/1iVC_Oc6m3YMjnuTBgHwe7Yl_O9du1U1S/view?usp=sharing)
+
+Deliverable #7:
+
+[Deliverable 7.pdf](https://github.com/noamfish/CS691---Capstone-Project/files/10136583/Deliverable.7.pdf)
+
+<a href="https://www.youtube.com/watch?v=o8HRkO-kZeo" rel="nofollow">Deliverable # 7 Video</a><br>
