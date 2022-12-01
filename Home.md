@@ -5,7 +5,39 @@ We will use this page to track our project, store files, and present ideas as we
 Team Members:
 
 ***
+<html>
+<body>
+<!--StartFragment-->
 
+<hr>
+--
+  | <h1><a id="user-content-team-members" class="anchor" aria-hidden="true" href="#team-members"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Team Members</h1>
+  | <table role="table">
+  | <tbody><tr>
+  | <td align="center">
+  | <img src="https://github.com/anku518/Squander/raw/main/TeamPhotos/Aakansha-Agarwala.jpg" width="250"><br>Aakansha Agarwala<br>(Project Manager/Scrum Master)<br><a href="#">aakansha.agarwala@pace.edu</a>
+  | </td>
+  | <td align="center">
+  | <img src="https://github.com/anku518/Squander/raw/main/TeamPhotos/redTree_zoom.jpeg" width="205"><br>Austin Blaise<br>(Cloud Engineer)<br><a href="#">austin.puthen@pace.edu</a>
+  | </td>
+  | <td align="center">
+  | <img src="https://github.com/anku518/Squander/raw/main/TeamPhotos/Nicholas-Wong.jfif" width="280"><br>Nicholas Wong<br>(Machine Learning Engineer)<br><a href="#">nw27317n@pace.edu</a>
+  | </td>
+  | </tr>
+  | <tr>
+  | <td align="center">
+  | <img src="https://github.com/anku518/Squander/raw/main/TeamPhotos/Rajat-Nagavkar.jpeg" width="250"><br>Rajat Nagavkar<br>(iOS Developer)<br><a href="#">rajat.nagavkar@pace.edu</a>
+  | </td>
+  | <td align="center">
+  | <img src="https://github.com/anku518/Squander/raw/main/TeamPhotos/Suryadeep_Nallana.jpg" width="250"><br>Suryadeep Nallana<br>(FullStack Developer/Quality Analyst)<br><a href="#">sn86843n@pace.edu</a>
+  | </td>
+  | </tr>
+  | </tbody></table>
+  | <hr>
+
+<!--EndFragment-->
+</body>
+</html>
 Noam Fisherman  <br />
 <img src="https://user-images.githubusercontent.com/60551996/159976174-84db126b-60c4-44c7-8366-c260a6216254.jpg" alt="" title="" width="450" height="300" />
 
@@ -58,4 +90,27 @@ Deliverable #6:
 
 [Deliverable # 6 Presentation Slides](https://github.com/noamfish/CS691---Capstone-Project/files/9933170/Deliverable.6.pdf)
 
-[Deliverable # 6 Video](https://drive.google.com/file/d/1iVC_Oc6m3YMjnuTBgHwe7Yl_O9du1U1S/view?usp=sharing)
+[Deliverable # 6 Video](https://drive.google.com/file/d/1iVC_Oc6m3YMjnuTBgHwe7Yl_O9du1U1S/view?usp=sharing)<hr>
+<h1><a id="user-content-team-members" class="anchor" aria-hidden="true" href="[#team-members](https://github.com/anku518/Squander/wiki#team-members)"><svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path fill-rule="evenodd" d="M7.775 3.275a.75.75 0 001.06 1.06l1.25-1.25a2 2 0 112.83 2.83l-2.5 2.5a2 2 0 01-2.83 0 .75.75 0 00-1.06 1.06 3.5 3.5 0 004.95 0l2.5-2.5a3.5 3.5 0 00-4.95-4.95l-1.25 1.25zm-4.69 9.64a2 2 0 010-2.83l2.5-2.5a2 2 0 012.83 0 .75.75 0 001.06-1.06 3.5 3.5 0 00-4.95 0l-2.5 2.5a3.5 3.5 0 004.95 4.95l1.25-1.25a.75.75 0 00-1.06-1.06l-1.25 1.25a2 2 0 01-2.83 0z"></path></svg></a>Team Members</h1>
+<table role="table">
+  <tbody><tr>
+    <td align="center">
+<img src="https://github.com/anku518/Squander/raw/main/TeamPhotos/Aakansha-Agarwala.jpg" width="250"><br>Aakansha Agarwala<br>(Project Manager/Scrum Master)<br><a href="[#](https://github.com/anku518/Squander/wiki#)">aakansha.agarwala@pace.edu</a>
+</td>
+    <td align="center">
+<img src="https://github.com/anku518/Squander/raw/main/TeamPhotos/redTree_zoom.jpeg" width="205"><br>Austin Blaise<br>(Cloud Engineer)<br><a href="[#](https://github.com/anku518/Squander/wiki#)">austin.puthen@pace.edu</a>
+</td>
+    <td align="center">
+<img src="https://github.com/anku518/Squander/raw/main/TeamPhotos/Nicholas-Wong.jfif" width="280"><br>Nicholas Wong<br>(Machine Learning Engineer)<br><a href="[#](https://github.com/anku518/Squander/wiki#)">nw27317n@pace.edu</a>
+</td>
+  </tr>
+  <tr>
+    <td align="center">
+<img src="https://github.com/anku518/Squander/raw/main/TeamPhotos/Rajat-Nagavkar.jpeg" width="250"><br>Rajat Nagavkar<br>(iOS Developer)<br><a href="[#](https://github.com/anku518/Squander/wiki#)">rajat.nagavkar@pace.edu</a>
+</td>
+    <td align="center">
+<img src="https://github.com/anku518/Squander/raw/main/TeamPhotos/Suryadeep_Nallana.jpg" width="250"><br>Suryadeep Nallana<br>(FullStack Developer/Quality Analyst)<br><a href="[#](https://github.com/anku518/Squander/wiki#)">sn86843n@pace.edu</a>
+</td>
+  </tr>
+</tbody></table>
+<hr>
