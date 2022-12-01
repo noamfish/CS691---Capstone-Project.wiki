@@ -14,7 +14,7 @@ Team Members:
 
 <img src="https://user-images.githubusercontent.com/60551996/160032959-7175af64-d07f-45da-b97a-a3a38bf218a8.JPG" alt="" title="" width="450" height="700" />
 
-![image_123986672](https://user-images.githubusercontent.com/60551996/160032959-7175af64-d07f-45da-b97a-a3a38bf218a8.JPG)
+<img src="https://user-images.githubusercontent.com/60551996/159999534-0cff5c3b-5356-4ee2-bd30-3275806cc65d.png" alt="" title="" width="450" height="450" />
 
 ![Lauren Studios - Griffin King (21QUIN-2328629) - Google Chrome 5_1_2021 11_33_45 PM](https://user-images.githubusercontent.com/60551996/159999534-0cff5c3b-5356-4ee2-bd30-3275806cc65d.png)
 
