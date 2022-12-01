@@ -79,4 +79,4 @@ Deliverable #7:
 
 [Deliverable 7 Presentation Slides](https://github.com/noamfish/CS691---Capstone-Project/files/10136583/Deliverable.7.pdf)
 
-<a href="https://www.youtube.com/watch?v=o8HRkO-kZeo" rel="nofollow">Deliverable # 7 Video</a><br>
+<a href="https://youtu.be/fhOOc7ka-ME" rel="nofollow">Deliverable # 7 Video</a><br>
