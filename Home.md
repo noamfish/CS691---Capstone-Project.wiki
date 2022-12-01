@@ -9,7 +9,7 @@ Team Members:
 * Griffin King
 * Mohan Nawani
 
-![IMG_9992](https://user-images.githubusercontent.com/60551996/159976174-84db126b-60c4-44c7-8366-c260a6216254.jpg width="150" height="100")
+![IMG_9992 width="150" height="100"](https://user-images.githubusercontent.com/60551996/159976174-84db126b-60c4-44c7-8366-c260a6216254.jpg)
 ![60f04e79-0c0f-4820-aa1f-df003e4eaf17](https://user-images.githubusercontent.com/60551996/159965650-4157600e-8e11-4228-8dbe-adf714515803.jpg)
 ![image_123986672](https://user-images.githubusercontent.com/60551996/160032959-7175af64-d07f-45da-b97a-a3a38bf218a8.JPG)
 
