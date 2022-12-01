@@ -3,8 +3,13 @@ Welcome to the CS691---Capstone-Project wiki!
 We will use this page to track our project, store files, and present ideas as we develop our final project.  Feel free to check out out team pictures by clicking the link in the sidebar.
 
 Team Members:
+
+***
+
 Noam Fisherman
 <img src="https://user-images.githubusercontent.com/60551996/159976174-84db126b-60c4-44c7-8366-c260a6216254.jpg" alt="" title="" width="450" height="300" />
+
+***
 
 Gaurav Haral
 <img src="https://user-images.githubusercontent.com/60551996/159965650-4157600e-8e11-4228-8dbe-adf714515803.jpg" alt="" title="" width="450" height="600" />
