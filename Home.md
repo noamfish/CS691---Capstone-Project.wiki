@@ -12,7 +12,7 @@ Team Members:
 
 <img src="https://user-images.githubusercontent.com/60551996/159965650-4157600e-8e11-4228-8dbe-adf714515803.jpg" alt="" title="" width="450" height="600" />
 
-<img src="https://user-images.githubusercontent.com/60551996/160032959-7175af64-d07f-45da-b97a-a3a38bf218a8.JPG" alt="" title="" width="450" height="600" />
+<img src="https://user-images.githubusercontent.com/60551996/160032959-7175af64-d07f-45da-b97a-a3a38bf218a8.JPG" alt="" title="" width="450" height="900" />
 
 ![image_123986672](https://user-images.githubusercontent.com/60551996/160032959-7175af64-d07f-45da-b97a-a3a38bf218a8.JPG)
 
