@@ -8,7 +8,7 @@ Team Members:
 * Ileana Kennedy
 * Griffin King
 * Mohan Nawani
-<img src="https://user-images.githubusercontent.com/60551996/159976174-84db126b-60c4-44c7-8366-c260a6216254.jpg" alt="Kitten" title="A cute kitten" width="300" height="300" />
+<img src="https://user-images.githubusercontent.com/60551996/159976174-84db126b-60c4-44c7-8366-c260a6216254.jpg" alt="Kitten" title="A cute kitten" width="450" height="300" />
 
 
 ![IMG_9992](https://user-images.githubusercontent.com/60551996/159976174-84db126b-60c4-44c7-8366-c260a6216254.jpg)
