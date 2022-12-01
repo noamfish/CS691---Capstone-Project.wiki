@@ -3,15 +3,19 @@ Welcome to the CS691---Capstone-Project wiki!
 We will use this page to track our project, store files, and present ideas as we develop our final project.  Feel free to check out out team pictures by clicking the link in the sidebar.
 
 Team Members:
-* Noam Fisherman
+Noam Fisherman
 <img src="https://user-images.githubusercontent.com/60551996/159976174-84db126b-60c4-44c7-8366-c260a6216254.jpg" alt="" title="" width="450" height="300" />
-* Gaurav Haral
+
+Gaurav Haral
 <img src="https://user-images.githubusercontent.com/60551996/159965650-4157600e-8e11-4228-8dbe-adf714515803.jpg" alt="" title="" width="450" height="600" />
-* Ileana Kennedy
+
+Ileana Kennedy
 <img src="https://user-images.githubusercontent.com/60551996/160032959-7175af64-d07f-45da-b97a-a3a38bf218a8.JPG" alt="" title="" width="450" height="700" />
-* Griffin King
+
+Griffin King
 <img src="https://user-images.githubusercontent.com/60551996/159999534-0cff5c3b-5356-4ee2-bd30-3275806cc65d.png" alt="" title="" width="450" height="450" />
-* Mohan Nawani
+
+Mohan Nawani
 <img src="https://user-images.githubusercontent.com/60551996/166976145-1c5fa672-b8c8-408d-bf65-909e341e7880.jpg" alt="" title="" width="450" height="600" />
 
 
