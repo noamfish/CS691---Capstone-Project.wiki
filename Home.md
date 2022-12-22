@@ -1,5 +1,8 @@
 Welcome to the CS691---Capstone-Project wiki!
 
+### Space Fighter
+Space Fighter is a game in which the player fights against different enemies on their way through a spaceship.  Each enemy has its behavior determined by a Recurrent Neural Network which has been trained using Reinforcement Learning. Each level is randomly generated using our modular level generator.  For these reasons each playthrough is different from the last, insuring the game is fun to play multiple times. 
+
 We will use this page to track our project, store files, and present ideas as we develop our final project.  Feel free to check out out team pictures by clicking the link in the sidebar.
 
 ***
