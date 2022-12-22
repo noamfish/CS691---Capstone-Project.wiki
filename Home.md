@@ -85,5 +85,9 @@ Deliverable #8:
 
 [Deliverable # 8 Presentation Slides](https://github.com/noamfish/CS691---Capstone-Project/files/10290709/Deliverable.8.pdf)
 
+
+
 [Presentation of Technologies and Features Slides](https://github.com/noamfish/CS691---Capstone-Project/files/10290712/Final.Presentation.of.Technologies.and.Features.pdf)
+
+[Technologies and Features Video Presentation](https://youtu.be/tzZMsKqERes)
 
