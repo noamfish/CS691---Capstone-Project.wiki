@@ -41,6 +41,7 @@ We will use this page to track our project, store files, and present ideas as we
 
 ***
 ![MVP](https://user-images.githubusercontent.com/60551996/209241605-65ebb5cd-dc67-42b1-a190-a15165cd9aa6.PNG)
+![MenuSS](https://user-images.githubusercontent.com/60551996/209241911-c2456ad7-cdc9-43d5-9661-ccf4445cceb2.PNG)
 ![GameSS](https://user-images.githubusercontent.com/60551996/209241793-5fbe2698-2c9a-4b37-a4a0-02ba4d489479.PNG)
 
 
